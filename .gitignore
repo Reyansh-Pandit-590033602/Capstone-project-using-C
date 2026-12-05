@@ -1,0 +1,11 @@
+# Compiled binaries & object files
+*.exe
+*.o
+*.out
+library
+
+# Runtime generated data & report files
+books.txt
+members.txt
+issues.txt
+library_report.txt
